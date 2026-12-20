@@ -24,6 +24,16 @@ Normalized by π(N^{1/3}):
 | Ceiling of the construction used | 1/2 (Remark 6.3) | ≈ 0.3616 (Prop. 6.8) |
 | Upper bound, this paper (Prop. 4.2) | ≤ 160.49 | ≤ 160.99 |
 
+## AmJC version (December 2026)
+
+`manuscript/amjc/` holds the revised manuscript in the American Journal of Combinatorics template (anonymised for double-blind review), titled *Degree fibres, odd cycles and the third-order term in Erdős's distinct subset products problem*. Compared with the version above it
+
+- lowers the upper constant to C₀ = 150.459… (squarefree 150.959…), via the orientation constant 1/log₂(9/8) and a sharper prime-factor count in the cofactor lemma;
+- proves that the factor 3 in τ_even ≤ 3b cannot go below 2 (complete graphs) and conjectures that 2 is correct, which would give C₀ = 115.86…;
+- replaces the squarefree ceiling 0.3616 by 1/3 (transversal argument) and shows by exhaustive search that disjoint blocks on at most four primes cannot beat 1/2.
+
+Its verification programs and recorded outputs are in [`verification/amjc/`](verification/amjc/README.md).
+
 ## Contents
 
 | Path | Purpose |
