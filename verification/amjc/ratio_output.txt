@@ -1,0 +1,10 @@
+d=1 sq=0 maxm=2 sets_above_base=0 best (m-base*d)/t=-1.0000 with m=0 :
+d=2 sq=0 maxm=4 sets_above_base=0 best (m-base*d)/t=-1.0000 with m=0 :
+d=3 sq=0 maxm=7 sets_above_base=21 best (m-base*d)/t=0.5000 with m=7 : 100 200 210 030 201 011 003
+d=4 sq=0 maxm=9 sets_above_base=10656 best (m-base*d)/t=0.5000 with m=9 : 1000 2000 0100 0200 2010 0030 2001 0011 0003
+d=1 sq=1 maxm=1 sets_above_base=0 best (m-base*d)/t=-1.0000 with m=0 :
+d=2 sq=1 maxm=2 sets_above_base=0 best (m-base*d)/t=-1.0000 with m=0 :
+d=3 sq=1 maxm=4 sets_above_base=0 best (m-base*d)/t=-1.0000 with m=0 :
+d=4 sq=1 maxm=5 sets_above_base=0 best (m-base*d)/t=-1.0000 with m=0 :
+d=5 sq=1 maxm=7 sets_above_base=0 best (m-base*d)/t=-1.0000 with m=0 :
+d=6 sq=1 maxm=9 sets_above_base=0 best (m-base*d)/t=-1.0000 with m=0 :

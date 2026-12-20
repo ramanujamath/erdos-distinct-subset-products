@@ -1,0 +1,1 @@
+connected graphs checked: 996, violations: 0, tight (tau=2b>0): 40

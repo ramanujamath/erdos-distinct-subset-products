@@ -1,0 +1,1 @@
+[Fraction(20240, 1), Fraction(20475, 1), Fraction(20304, 1), Fraction(19926, 1), Fraction(20592, 1), Fraction(20664, 1), Fraction(19530, 1), Fraction(17442, 1)] M = 20664
